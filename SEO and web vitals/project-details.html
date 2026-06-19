@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Detailed project information and case study">
+    <title>Project Details - Programming Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .project-detail {
+            padding: 50px 0;
+        }
+        
+        .project-detail-header {
+            margin-bottom: 3rem;
+        }
+        
+        .project-detail-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+        
+        .project-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .meta-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        
+        .meta-value {
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            margin-top: 0.3rem;
+        }
+        
+        .project-content {
+            background: var(--bg-light);
+            padding: 3rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+        
+        .project-content h2 {
+            font-size: 1.8rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        .project-content h3 {
+            font-size: 1.3rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-dark);
+        }
+        
+        .project-content p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+        
+        .project-list {
+            list-style: none;
+            margin: 1rem 0;
+        }
+        
+        .project-list li {
+            padding: 0.8rem 0;
+            padding-left: 2rem;
+            position: relative;
+            color: var(--text-light);
+        }
+        
+        .project-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--success);
+            font-weight: bold;
+        }
+        
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .tech-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-color);
+            text-align: center;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+        
+        .project-image-large {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+        
+        .project-links {
+            display: flex;
+            gap: 1rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .project-button {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .project-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .project-button-secondary {
+            background: white;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+        
+        .back-link:hover {
+            color: var(--secondary-color);
+        }
+        
+        .challenge-solution {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .challenge-solution > div {
+            padding: 1.5rem;
+            background: white;
+            border-radius: 8px;
+        }
+        
+        .challenge-solution h4 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            .challenge-solution {
+                grid-template-columns: 1fr;
+            }
+            
+            .project-detail-header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .project-image-large {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">DevPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Project Details -->
+    <section class="project-detail">
+        <div class="container">
+            <a href="projects.html" class="back-link">← Back to Projects</a>
+            
+            <div class="project-detail-header">
+                <h1>E-Commerce Platform</h1>
+                <p style="color: var(--text-light); font-size: 1.1rem;">A modern, scalable e-commerce solution built with the latest web technologies</p>
+            </div>
+
+            <div class="project-image-large"></div>
+
+            <div class="project-meta">
+                <div class="meta-item">
+                    <span class="meta-label">Project Date</span>
+                    <span class="meta-value">January - June 2024</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Duration</span>
+                    <span class="meta-value">6 Months</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Team Size</span>
+                    <span class="meta-value">5 Developers</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Status</span>
+                    <span class="meta-value" style="color: var(--success);">✓ Completed</span>
+                </div>
+            </div>
+
+            <div class="project-links">
+                <a href="#" class="project-button">View Live Demo</a>
+                <a href="#" class="project-button project-button-secondary">View on GitHub</a>
+            </div>
+
+            <div class="project-content">
+                <h2>Project Overview</h2>
+                <p>This comprehensive e-commerce platform is designed to provide a seamless shopping experience for customers while offering powerful management tools for store owners. The platform handles high traffic volumes with excellent performance and includes advanced features like real-time inventory management, personalized recommendations, and secure payment processing.</p>
+
+                <h3>Key Features</h3>
+                <ul class="project-list">
+                    <li>User authentication and profile management with JWT tokens</li>
+                    <li>Product catalog with advanced filtering and search functionality</li>
+                    <li>Shopping cart with persistent storage and session management</li>
+                    <li>Secure payment integration with Stripe and PayPal</li>
+                    <li>Real-time inventory tracking and stock management</li>
+                    <li>Order tracking and history for customers</li>
+                    <li>Admin dashboard for analytics and reporting</li>
+                    <li>Responsive design optimized for mobile and desktop</li>
+                    <li>SEO optimization for better search visibility</li>
+                    <li>Email notifications for orders and updates</li>
+                </ul>
+
+                <h2>Technology Stack</h2>
+                <div class="tech-stack">
+                    <div class="tech-item">React 18</div>
+                    <div class="tech-item">Node.js</div>
+                    <div class="tech-item">Express.js</div>
+                    <div class="tech-item">MongoDB</div>
+                    <div class="tech-item">Redux</div>
+                    <div class="tech-item">Stripe API</div>
+                    <div class="tech-item">JWT Auth</div>
+                    <div class="tech-item">Docker</div>
+                </div>
+
+                <h2>Challenges & Solutions</h2>
+                <div class="challenge-solution">
+                    <div>
+                        <h4>Challenge</h4>
+                        <p>Managing complex state across multiple components with multiple user interactions happening simultaneously</p>
+                    </div>
+                    <div>
+                        <h4>Solution</h4>
+                        <p>Implemented Redux for centralized state management, ensuring consistency and making debugging easier</p>
+                    </div>
+                </div>
+
+                <div class="challenge-solution">
+                    <div>
+                        <h4>Challenge</h4>
+                        <p>Handling large product catalogs with thousands of items while maintaining fast load times</p>
+                    </div>
+                    <div>
+                        <h4>Solution</h4>
+                        <p>Implemented pagination, lazy loading, and optimized database queries with proper indexing</p>
+                    </div>
+                </div>
+
+                <div class="challenge-solution">
+                    <div>
+                        <h4>Challenge</h4>
+                        <p>Ensuring secure payment processing and protecting user data from vulnerabilities</p>
+                    </div>
+                    <div>
+                        <h4>Solution</h4>
+                        <p>Used industry-standard encryption, implemented HTTPS, PCI compliance, and integrated trusted payment providers</p>
+                    </div>
+                </div>
+
+                <h2>Results & Impact</h2>
+                <p>The platform successfully launched with an initial user base of 10,000+ users. Key metrics include:</p>
+                <ul class="project-list">
+                    <li>99.9% uptime since launch</li>
+                    <li>Page load time under 2 seconds</li>
+                    <li>Mobile conversion rate increased by 45%</li>
+                    <li>Customer satisfaction score of 4.8/5</li>
+                    <li>Processing 5000+ transactions daily</li>
+                </ul>
+
+                <h2>What I Learned</h2>
+                <p>This project significantly enhanced my skills in full-stack development, particularly in:</p>
+                <ul class="project-list">
+                    <li>Building scalable React applications with complex state management</li>
+                    <li>Designing RESTful APIs with proper error handling</li>
+                    <li>Database optimization and query performance tuning</li>
+                    <li>Integration with third-party payment services</li>
+                    <li>DevOps and containerization with Docker</li>
+                    <li>Agile development methodology and team collaboration</li>
+                </ul>
+            </div>
+
+            <!-- Related Projects -->
+            <div style="margin-top: 4rem; padding-top: 2rem; border-top: 2px solid var(--border-color);">
+                <h2 style="color: var(--text-dark); margin-bottom: 2rem;">Related Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        <h3>Task Management App</h3>
+                        <p>Collaborative task management application with real-time updates.</p>
+                        <a href="project-details.html" class="project-link">View Project →</a>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                        <h3>Weather Dashboard</h3>
+                        <p>Real-time weather application with advanced visualizations.</p>
+                        <a href="project-details.html" class="project-link">View Project →</a>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                        <h3>Analytics Dashboard</h3>
+                        <p>Interactive analytics with comprehensive data visualization.</p>
+                        <a href="project-details.html" class="project-link">View Project →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Programming Portfolio. All rights reserved.</p>
+            <p>Designed & Built with <span class="heart">❤</span> by DevPortfolio</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

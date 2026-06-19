@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog and resources for learning programming and web development">
+    <title>Blog & Resources - Programming Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .blog-header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .blog-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .blog-section {
+            padding: 80px 0;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .blog-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .blog-date {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .blog-content {
+            padding: 1.5rem;
+        }
+
+        .blog-category {
+            display: inline-block;
+            background: var(--bg-light);
+            color: var(--primary-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .blog-card h3 {
+            font-size: 1.3rem;
+            margin: 0.5rem 0;
+            color: var(--text-dark);
+        }
+
+        .blog-excerpt {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin: 1rem 0;
+        }
+
+        .read-more {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .read-more:hover {
+            color: var(--secondary-color);
+        }
+
+        .newsletter-section {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+            margin-top: 4rem;
+            border-radius: 10px;
+        }
+
+        .newsletter-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 1rem;
+            max-width: 500px;
+            margin: 2rem auto;
+            flex-wrap: wrap;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            min-width: 200px;
+        }
+
+        .newsletter-form button {
+            padding: 12px 30px;
+            background-color: white;
+            color: var(--primary-color);
+            border: none;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .newsletter-form button:hover {
+            transform: translateY(-2px);
+        }
+
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .resource-card {
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .resource-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .resource-card a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .resource-card a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">DevPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Blog Header -->
+    <section class="blog-header">
+        <div class="container">
+            <h1>Blog & Resources</h1>
+            <p>Insights, tutorials, and tips for web developers</p>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="blog-section">
+        <div class="container">
+            <h2>Latest Articles</h2>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-date">
+                        <strong>June 19, 2024</strong><br>5 min read
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Web Development</span>
+                        <h3>Getting Started with React Hooks</h3>
+                        <p class="blog-excerpt">Discover how React Hooks revolutionize state management and make functional components more powerful. Learn useState, useEffect, and custom hooks.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-date">
+                        <strong>June 15, 2024</strong><br>8 min read
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Performance</span>
+                        <h3>Optimizing Web Performance: Best Practices</h3>
+                        <p class="blog-excerpt">Learn essential techniques to improve your website's performance including code splitting, lazy loading, and image optimization strategies.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-date">
+                        <strong>June 10, 2024</strong><br>6 min read
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Backend</span>
+                        <h3>Building RESTful APIs with Node.js and Express</h3>
+                        <p class="blog-excerpt">A comprehensive guide to building scalable and maintainable REST APIs using Node.js and Express.js with best practices and error handling.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-date">
+                        <strong>June 5, 2024</strong><br>7 min read
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">JavaScript</span>
+                        <h3>Mastering Async/Await in JavaScript</h3>
+                        <p class="blog-excerpt">Understand how async/await simplifies asynchronous programming. Learn error handling, parallel execution, and common pitfalls to avoid.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-date">
+                        <strong>May 28, 2024</strong><br>5 min read
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">CSS</span>
+                        <h3>Advanced CSS Grid Techniques</h3>
+                        <p class="blog-excerpt">Master CSS Grid with advanced techniques like auto-placement, named grid lines, and creating responsive layouts without media queries.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-date">
+                        <strong>May 20, 2024</strong><br>9 min read
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Full Stack</span>
+                        <h3>MERN Stack: Building Complete Applications</h3>
+                        <p class="blog-excerpt">Build full-stack applications using MongoDB, Express, React, and Node.js. Learn architecture patterns and deployment strategies.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="blog-section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <h2>Useful Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <h3>📚 Learning Platforms</h3>
+                    <p>Quality resources for learning web development:</p>
+                    <ul style="list-style: none; padding: 1rem 0;">
+                        <li>• <a href="#">freeCodeCamp</a></li>
+                        <li>• <a href="#">Codecademy</a></li>
+                        <li>• <a href="#">Udemy</a></li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <h3>🛠️ Developer Tools</h3>
+                    <p>Essential tools for modern web development:</p>
+                    <ul style="list-style: none; padding: 1rem 0;">
+                        <li>• <a href="#">VS Code</a></li>
+                        <li>• <a href="#">GitHub</a></li>
+                        <li>• <a href="#">Chrome DevTools</a></li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <h3>📖 Documentation</h3>
+                    <p>Official docs for popular frameworks:</p>
+                    <ul style="list-style: none; padding: 1rem 0;">
+                        <li>• <a href="#">React Docs</a></li>
+                        <li>• <a href="#">MDN Web Docs</a></li>
+                        <li>• <a href="#">Node.js Docs</a></li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <h3>🚀 Deployment</h3>
+                    <p>Platforms for hosting your applications:</p>
+                    <ul style="list-style: none; padding: 1rem 0;">
+                        <li>• <a href="#">Netlify</a></li>
+                        <li>• <a href="#">Vercel</a></li>
+                        <li>• <a href="#">Heroku</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="newsletter-section">
+                <h2>Subscribe to My Newsletter</h2>
+                <p>Get weekly tips and tutorials delivered to your inbox</p>
+                <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Programming Portfolio. All rights reserved.</p>
+            <p>Designed & Built with <span class="heart">❤</span> by DevPortfolio</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function subscribeNewsletter(event) {
+            event.preventDefault();
+            showNotification('Thanks for subscribing! Check your email.', 'success');
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>

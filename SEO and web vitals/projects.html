@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse all projects from my programming portfolio">
+    <title>Projects - Programming Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .project-detail {
+            padding: 50px 0;
+        }
+        
+        .project-detail-header {
+            margin-bottom: 3rem;
+        }
+        
+        .project-detail-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+        
+        .project-meta {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin: 1.5rem 0;
+        }
+        
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .meta-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        
+        .meta-value {
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            margin-top: 0.3rem;
+        }
+        
+        .project-content {
+            background: var(--bg-light);
+            padding: 3rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+        
+        .project-content h2 {
+            font-size: 1.8rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        .project-content p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+        
+        .project-list {
+            list-style: none;
+            margin: 1rem 0;
+        }
+        
+        .project-list li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            color: var(--text-light);
+        }
+        
+        .project-list li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+        }
+        
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .tech-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-color);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar (same as main site) -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">DevPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Projects Gallery -->
+    <section class="projects">
+        <div class="container">
+            <h2>All Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" onclick="viewProject(1)">
+                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <h3>E-Commerce Platform</h3>
+                    <p>Full-stack e-commerce solution with product catalog, shopping cart, and payment integration using React, Node.js, and MongoDB.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                    </div>
+                    <a href="project-details.html?id=1" class="project-link">View Details →</a>
+                </div>
+
+                <div class="project-card" onclick="viewProject(2)">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <h3>Task Management App</h3>
+                    <p>Collaborative task management application with real-time updates, user authentication, and team features built with Firebase.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Vue.js</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                    </div>
+                    <a href="project-details.html?id=2" class="project-link">View Details →</a>
+                </div>
+
+                <div class="project-card" onclick="viewProject(3)">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <h3>Weather Dashboard</h3>
+                    <p>Real-time weather application with location search, weather forecasts, and beautiful visualizations using weather APIs.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">REST API</span>
+                        <span class="tech-tag">CSS3</span>
+                    </div>
+                    <a href="project-details.html?id=3" class="project-link">View Details →</a>
+                </div>
+
+                <div class="project-card" onclick="viewProject(4)">
+                    <div class="project-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Interactive analytics dashboard with data visualization, real-time metrics, and comprehensive reporting using Chart.js.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Chart.js</span>
+                        <span class="tech-tag">Python Backend</span>
+                    </div>
+                    <a href="project-details.html?id=4" class="project-link">View Details →</a>
+                </div>
+
+                <div class="project-card" onclick="viewProject(5)">
+                    <div class="project-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                    <h3>Social Media App</h3>
+                    <p>Social networking platform with user profiles, messaging, notifications, and feed functionality built with modern stack.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">Express</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
+                    <a href="project-details.html?id=5" class="project-link">View Details →</a>
+                </div>
+
+                <div class="project-card" onclick="viewProject(6)">
+                    <div class="project-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);"></div>
+                    <h3>Blog Platform</h3>
+                    <p>Dynamic blog platform with markdown support, SEO optimization, comments system, and admin panel for content management.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">Markdown</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                    <a href="project-details.html?id=6" class="project-link">View Details →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Programming Portfolio. All rights reserved.</p>
+            <p>Designed & Built with <span class="heart">❤</span> by DevPortfolio</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

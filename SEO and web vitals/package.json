@@ -1,0 +1,30 @@
+{
+  "name": "programming-portfolio",
+  "version": "1.0.0",
+  "description": "A modern programming portfolio website built with HTML5, CSS3, and vanilla JavaScript",
+  "main": "index.html",
+  "author": "Your Name",
+  "license": "MIT",
+  "keywords": [
+    "portfolio",
+    "web development",
+    "programming",
+    "developer",
+    "projects",
+    "responsive"
+  ],
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "http-server",
+    "build": "echo 'No build step needed for static site'",
+    "test": "echo 'Add tests here'"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/programming-portfolio.git"
+  },
+  "homepage": "https://yourdomain.com"
+}
